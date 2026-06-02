@@ -1,0 +1,33 @@
+{
+  "key.category.devtools": "Dev Tools",
+  "key.devtools.log_viewer":      "Open Log Viewer",
+  "key.devtools.registry_browser":"Open Registry Browser",
+  "key.devtools.mixin_inspector": "Open Mixin Inspector",
+  "key.devtools.perf_hud":        "Toggle Performance HUD",
+
+  "screen.devtools.log_viewer.title":       "Log Viewer",
+  "screen.devtools.log_viewer.filter":      "Filter...",
+  "screen.devtools.log_viewer.autoscroll":  "Auto-scroll",
+  "screen.devtools.log_viewer.level.all":   "ALL",
+  "screen.devtools.log_viewer.level.debug": "DEBUG",
+  "screen.devtools.log_viewer.level.info":  "INFO",
+  "screen.devtools.log_viewer.level.warn":  "WARN",
+  "screen.devtools.log_viewer.level.error": "ERROR",
+  "screen.devtools.log_viewer.empty":       "No log lines match the current filter.",
+
+  "screen.devtools.registry.title":         "Registry Browser",
+  "screen.devtools.registry.search":        "Search...",
+  "screen.devtools.registry.tab.blocks":    "Blocks",
+  "screen.devtools.registry.tab.items":     "Items",
+  "screen.devtools.registry.tab.entities":  "Entities",
+  "screen.devtools.registry.tab.sounds":    "Sounds",
+  "screen.devtools.registry.tab.particles":  "Particles",
+  "screen.devtools.registry.copied":        "Copied!",
+
+  "screen.devtools.mixin.title":            "Mixin Inspector",
+  "screen.devtools.mixin.search":           "Search class or config...",
+  "screen.devtools.mixin.empty":            "No mixins loaded.",
+
+  "devtools.toast.config_reloaded":         "Config file changed",
+  "devtools.toast.config_reloaded.desc":    "%s was modified on disk"
+}

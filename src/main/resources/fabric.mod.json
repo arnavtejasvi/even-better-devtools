@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "devtools",
+  "version": "${version}",
+  "name": "Even Better Developer Tools",
+  "description": "In-game tools for Fabric mod developers — log viewer, registry browser, config hot-reload, and mixin inspector.",
+  "authors": ["arnav"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.arnav.devtools.DevToolsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
